@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f7fc;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:260px;
+    height:100vh;
+    background:#111827;
+    padding-top:20px;
+}
+
+.logo{
+    color:white;
+    text-align:center;
+    font-size:24px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar ul li{
+    margin:8px 15px;
+}
+
+.sidebar ul li a{
+    display:block;
+    text-decoration:none;
+    color:#d1d5db;
+    padding:14px 18px;
+    border-radius:10px;
+    transition:.3s;
+    background-color: #001440;
+}
+
+.sidebar ul li a:hover{
+    background:#2563eb;
+    color:white;
+}
+
+.sidebar ul li a.active{
+    background:#2563eb;
+    color:white;
+}
+
+.main-content{
+    margin-left:260px;
+    padding:30px;
+}
+
+.topbar{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.page-title{
+    font-size:28px;
+    font-weight:700;
+    color:#111827;
+}
+
+.page-subtitle{
+    color:#6b7280;
+}
+
+.card-box{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 5px 25px rgba(0,0,0,.08);
+}
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead{
+    background:#111827;
+    color:white;
+}
+
+.table td,
+.table th{
+    vertical-align:middle;
+}
+
+.table img{
+    border-radius:8px;
+}
+
+.btn-primary{
+    background:#2563eb;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#1d4ed8;
+}
+
+.stat-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 25px rgba(0,0,0,.08);
+}
+
+.stat-card h2{
+    font-size:40px;
+    font-weight:700;
+}
+
+.stat-card p{
+    color:#6b7280;
+    margin-bottom:0;
+}
